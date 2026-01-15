@@ -1,0 +1,13 @@
+[model]
+name = "large-v3"
+device = "cuda"
+compute_type = "float16"
+
+[server]
+host = "0.0.0.0"
+port = 8000
+max_file_size_mb = 500
+
+[transcription]
+language = "auto"  # "auto" for detection, or ISO code like "en", "es", "fr"
+task = "transcribe"  # "transcribe" or "translate" (to English)
